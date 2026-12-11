@@ -42,7 +42,7 @@ A **multi-page, animated portfolio that takes the visitor through my journey** (
   - Task: match 1.7 million business records against nearly 10 million noisy records from two other sources (typos, abbreviations, missing addresses, renamed businesses, near-matches that are different businesses)
   - Catch: training data covered only the US and India, but 15% of the test set was unlabeled French records
   - Pipeline: fine-tuned LaBSE retriever (50 candidates per record, captures 99.9% of true matches on validation) → XLM-RoBERTa cross-encoder reranker → LightGBM decision model on 244 features, including features about records competing for the same match. Self-training on the French records, using the most confident predictions as pseudo-labels
-- Research paper: *Personalized AI Powered Learning Path Generator* (IET SET conference), with Dr. Vanitha M
+- Research paper: *Personalized AI Powered Learning Path Generator*, co-authored with Dr. Vanitha M and presented at GEn-CITy 2026
 
 ### Certifications
 - Artificial Intelligence with Python, Friends Union Energising Lives (FUEL), Pune
@@ -63,7 +63,7 @@ Use the numbers below; they come from the repos and papers. **Don't invent metri
 | # | Project | Repo | Visibility | Key facts |
 |---|---|---|---|---|
 | 1 | **Multimodal Product Price Predictor** ⭐ featured | [multimodal-price-predictor](https://github.com/Parth3557/multimodal-price-predictor) | Public | Amazon ML Challenge 2025, **AIR 38 / 9,000+**. BERT + ViT dual encoder, fusion head, SMAPE loss, AdamW + cosine LR. PyTorch |
-| 2 | **AI-Powered Learning Path Generator** ⭐ featured | [ai-learning-path-generator](https://github.com/Parth3557/ai-learning-path-generator) | Public | Knowledge graph + DAG + RAG + XAI. **100% prerequisite satisfaction, 100% retrieval hit rate**, explanation cache 5.06 s → 89.6 ms. Flask, MySQL, ChromaDB, Gemini. IET SET paper |
+| 2 | **AI-Powered Learning Path Generator** ⭐ featured | [ai-learning-path-generator](https://github.com/Parth3557/ai-learning-path-generator) | Public | Knowledge graph + DAG + RAG + XAI. 28/28 prerequisite relationships satisfied in the evaluated graph. All 30 benchmark queries returned passages; correct-source retrieval was not measured. Flask, MySQL, ChromaDB, Gemini. Presented at GEn-CITy 2026 |
 | 3 | **RAG ML Study Assistant** ⭐ featured | [RAG](https://github.com/Parth3557/RAG) | Public | PyMuPDF + Tesseract OCR ingestion, MiniLM embeddings, FAISS IndexFlatIP, Qwen2.5-7B via HF Inference, Flask, page-cited answers |
 | 4 | **Artifact-Robust GI Endoscopy Classifier** | private | **Private: show "Research · paper under review", no code link** | FastViT-SA24 + GRL + DFR, six release gates against shortcut learning. **97.99% accuracy, 97.79% tissue-only**, border-only ≈ chance (24.6%), 5 seeds |
 | 5 | **Grassroots Football Talent Analytics** | private | **Private: show "Research · paper under review", no code link** | Low-cost video analytics: YOLO detection, BoT-SORT/ByteTrack/Deep-EIoU tracking, pitch calibration, RTS-smoothed kinematics → player profiles. Flask demo |
